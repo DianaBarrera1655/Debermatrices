@@ -1,0 +1,32 @@
+﻿# Java / NetBeans
+build/
+dist/
+*.class
+*.jar
+nbproject/private/
+
+# Eclipse / IntelliJ
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Node / Web
+node_modules/
+.env
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
